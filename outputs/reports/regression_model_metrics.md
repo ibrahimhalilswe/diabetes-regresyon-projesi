@@ -1,0 +1,11 @@
+| Model                        | Kategori                           | En Iyi Parametreler                                          |     MAE |     MSE |    RMSE |       R2 |   CV R2 (mean) |   CV R2 (std) |
+|:-----------------------------|:-----------------------------------|:-------------------------------------------------------------|--------:|--------:|--------:|---------:|---------------:|--------------:|
+| SVR (RBF)                    | Kernel Tabanli                     | {'C': 100, 'epsilon': 5, 'gamma': 'auto'}                    | 41.0879 | 2724.08 | 52.1927 | 0.485843 |       0.430811 |     0.0608417 |
+| Lasso                        | Duzenlilestirilmis (Regularized)   | {'alpha': 1}                                                 | 42.2942 | 2739.3  | 52.3384 | 0.48297  |       0.481601 |     0.0731134 |
+| XGBoost                      | Agac Tabanli & Topluluk (Ensemble) | {'learning_rate': 0.03, 'max_depth': 2, 'n_estimators': 200} | 42.8945 | 2755.02 | 52.4883 | 0.480003 |       0.458183 |     0.0737511 |
+| Gradient Boosting            | Agac Tabanli & Topluluk (Ensemble) | {'learning_rate': 0.03, 'max_depth': 2, 'n_estimators': 150} | 43.1387 | 2771.17 | 52.6419 | 0.476956 |       0.455824 |     0.0758069 |
+| ElasticNet                   | Duzenlilestirilmis (Regularized)   | {'alpha': 1, 'l1_ratio': 0.8}                                | 43.091  | 2775.92 | 52.687  | 0.476059 |       0.476518 |     0.0724213 |
+| Linear Regression (Baseline) | Duzenlilestirilmemis (Baseline)    | -                                                            | 42.1262 | 2792.77 | 52.8467 | 0.472878 |       0.477397 |     0.0699839 |
+| Ridge                        | Duzenlilestirilmis (Regularized)   | {'alpha': 100}                                               | 43.2074 | 2800.8  | 52.9226 | 0.471363 |       0.477038 |     0.0723445 |
+| Random Forest                | Agac Tabanli & Topluluk (Ensemble) | {'max_depth': 5, 'n_estimators': 300}                        | 43.324  | 2887.19 | 53.7326 | 0.455057 |       0.441989 |     0.096135  |
+| Decision Tree                | Agac Tabanli                       | {'max_depth': 3}                                             | 44.9246 | 3137.46 | 56.0131 | 0.407819 |       0.365598 |     0.150498  |
